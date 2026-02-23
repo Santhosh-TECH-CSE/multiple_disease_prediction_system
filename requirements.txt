@@ -1,4 +1,5 @@
 streamlit
+streamlit-option-menu
 numpy
 pandas
 scikit-learn>=1.4.0
